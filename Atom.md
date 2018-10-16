@@ -42,8 +42,8 @@
 4. `pyls-black` should now be ready to use! When you open a Python file, the Python Language Server (`pyls`) will be started in the background. You can then format your code with `black` by:
 
    * Right-clicking in the editor and choosing _Format Code_ from the context menu
-   * Using the `⌘⇧C` keyboard shortcut
-   * Opening the command palette and choosing the _Code Format - Format Code_ command
+   * Or using the `⌘⇧C` keyboard shortcut
+   * Or opening the command palette and choosing the _Code Format - Format Code_ command
 
    `atom-ide-ui` can also be configured to [format on save](#format-on-save).
 
