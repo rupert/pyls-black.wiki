@@ -43,7 +43,7 @@
 
    * Right-clicking in the editor and choosing _Format Code_ from the context menu
    * Or using the `⌘⇧C` keyboard shortcut
-   * Or opening the command palette and choosing the _Code Format - Format Code_ command
+   * Or opening the command palette `⌘⇧P` and choosing the _Code Format - Format Code_ command
 
    `atom-ide-ui` can also be configured to [format on save](#format-on-save).
 
