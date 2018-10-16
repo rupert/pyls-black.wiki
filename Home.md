@@ -1,3 +1,1 @@
-Installation and usage guides:
-
-* [Atom](Atom)
+* [Using `pyls-black` in Atom](Atom)
