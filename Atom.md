@@ -1,4 +1,4 @@
-# Using `pyls-black` with Atom
+# Using `pyls-black` in Atom
 
 1.  Install [Atom](https://atom.io/) and the [ide-python](https://atom.io/packages/ide-python) package:
 
