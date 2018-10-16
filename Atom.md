@@ -65,3 +65,13 @@ Alternatively you can update your Atom config file directly:
     "atom-ide-code-format":
       formatOnSave: true
 ```
+
+# Help!
+
+Most issues can be debugged using the logs but you'll need to enable them first:
+
+1. View &rarr; Developer &rarr; Toggle Developer Tools `⌥⌘I`
+2. Click on the _Console_ tab and type `atom.config.set('core.debugLSP', true)` to enable debugging
+3. Restart Atom `⌘Q` for the config change to take effect
+4. Re-open the Developer Tools (see step 1)
+5. When you open a Python file you should see some log messages in the console
