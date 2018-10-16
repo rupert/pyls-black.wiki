@@ -16,7 +16,7 @@
 4. Upload to PyPI:
 
    ```shell
-   twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+   twine upload dist/*
    ```
 
    https://pypi.org/project/pyls-black/
