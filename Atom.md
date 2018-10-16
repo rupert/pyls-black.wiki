@@ -39,7 +39,7 @@
        python: "/Users/rupert/.virtualenvs/ide-python/bin/python3"
    ```
 
-4. `pyls-black` should now be ready to use! When you open a Python file, the Python Language Server (`pyls`) will be started in the background. You can then format your code using `black` by:
+4. `pyls-black` should now be ready to use! When you open a Python file, the Python Language Server (`pyls`) will be started in the background. You can then format your code with `black` by:
 
    * Right-clicking in the editor and choosing _Format Code_ from the context menu
    * Using the `⌘⇧C` keyboard shortcut
