@@ -20,3 +20,5 @@
    ```
 
    https://pypi.org/project/pyls-black/
+
+5. Create a release/tag in GitHub.
