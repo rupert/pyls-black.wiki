@@ -45,6 +45,8 @@
    * Using the `⌘⇧C` keyboard shortcut
    * Opening the command palette and choosing the _Code Format - Format Code_ command
 
+   `atom-ide-ui` can also be configured to [format on save](#format-on-save).
+
 # Configuring `black`
 
 The `pyls-black` plugin will use your project's existing [`pyproject.toml`](https://github.com/ambv/black#pyprojecttoml) file if it has one.
