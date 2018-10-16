@@ -23,7 +23,7 @@
 
    Note: this will create a virtualenv in `~/.virtualenvs/ide-python` but the exact location is up to you!
 
-3. Set the Python path in the `ide-python`:
+3. Set the Python path in `ide-python`:
 
    Atom &rarr; Preferences &rarr; Packages &rarr; `ide-python` &rarr; Under _Settings_ &rarr; Python Executable
 
