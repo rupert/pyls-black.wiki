@@ -20,4 +20,16 @@
    ```
 
    Note: this will create a virtualenv in `~/.virtualenvs/ide-python` but the exact location is up to you!
-   
+
+# Format on Save
+
+Atom &rarr; Preferences &rarr; Packages &rarr; `atom-ide-ui` &rarr; Code Formatting &rarr; Format on Save
+
+```cson
+# config.cson
+
+"*":
+  "atom-ide-ui":
+    "atom-ide-code-format":
+      formatOnSave: true
+```
