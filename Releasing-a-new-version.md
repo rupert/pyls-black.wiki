@@ -2,13 +2,13 @@
 2. Build the wheel:
 
    ```shell
-   python setup.py sdist bdist_wheel
+   make build
    ```
 
 3. Upload to the test PyPI:
 
    ```shell
-   twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+   make test-upload
    ```
 
    https://test.pypi.org/project/pyls-black/
@@ -16,7 +16,7 @@
 4. Upload to PyPI:
 
    ```shell
-   twine upload dist/*
+   make upload
    ```
 
    https://pypi.org/project/pyls-black/
